@@ -1,3 +1,4 @@
+import { Instagram } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import brandLogo from '../sandborn-logo.svg';
 
@@ -12,6 +13,15 @@ export default function Footer() {
           </a>
           <p className="mt-3 max-w-xs text-sm leading-6 text-slate-600">{t.footer.tagline}</p>
           <p className="mt-3 text-sm text-slate-600">{t.footer.contactPerson}</p>
+          <a
+            href="https://www.instagram.com/sandborneducare?bqrl=MTliajVjNmJzNTRtaw%3D%3D&utm_source=qr"
+            target="_blank"
+            rel="noreferrer"
+            aria-label={t.footer.instagram}
+            className="mt-4 inline-flex h-11 w-11 items-center justify-center border border-slate-300 text-slate-600 transition-colors hover:border-gold hover:text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+          >
+            <Instagram size={19} aria-hidden="true" />
+          </a>
         </div>
         <div>
           <h3 className="text-sm font-semibold">{t.footer.addressTitle}</h3>

@@ -63,7 +63,7 @@ const translations = {
     },
     footer: {
       tagline: "Guiding Your Dreams. Your Children's Future Is Our Responsibility.",
-      contactPerson: 'Contact person: Arun Biju',
+      contactPerson: 'Contact person: Arun Biju', instagram: 'Follow Sandborn Educare on Instagram',
       addressTitle: 'Find us', contactTitle: 'Talk to us', branchesTitle: 'Branches',
       disclaimer: 'Sandborn Educare provides education counselling and admission guidance. Admissions, eligibility, fees and scholarships are subject to the respective institutions’ criteria.',
       copyright: 'Copyright {year} Sandborn Educare. With care for every next step.',
@@ -134,7 +134,7 @@ const translations = {
     },
     footer: {
       tagline: 'നിങ്ങളുടെ സ്വപ്നങ്ങൾക്ക് ഞങ്ങളുടെ മാർഗ്ഗനിർദ്ദേശം — നിങ്ങളുടെ കുട്ടികളുടെ ഭാവി ഞങ്ങളുടെ ഉത്തരവാദിത്തം!',
-      contactPerson: 'ബന്ധപ്പെടേണ്ട വ്യക്തി: Arun Biju',
+      contactPerson: 'ബന്ധപ്പെടേണ്ട വ്യക്തി: Arun Biju', instagram: 'Instagram-ൽ Sandborn Educare-നെ പിന്തുടരുക',
       addressTitle: 'ഞങ്ങളെ കണ്ടെത്താം', contactTitle: 'സംസാരിക്കാം', branchesTitle: 'ബ്രാഞ്ചുകൾ',
       disclaimer: 'സാൻബോൺ എഡ്യൂകെയർ വിദ്യാഭ്യാസ കൗൺസിലിംഗും അഡ്മിഷൻ മാർഗ്ഗനിർദ്ദേശവും നൽകുന്നു. അഡ്മിഷൻ, യോഗ്യത, ഫീസ്, സ്കോളർഷിപ്പ് എന്നിവ ബന്ധപ്പെട്ട സ്ഥാപനങ്ങളുടെ മാനദണ്ഡങ്ങൾക്ക് വിധേയമാണ്.',
       copyright: 'പകർപ്പവകാശം {year} Sandborn Educare. ഓരോ ചുവടുവെപ്പിലും കരുതലോടെ.',
