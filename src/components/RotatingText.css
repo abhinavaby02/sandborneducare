@@ -1,0 +1,51 @@
+.text-rotate {
+  display: inline-flex;
+  position: relative;
+  vertical-align: middle;
+}
+
+.text-rotate-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.text-rotate-measure {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: max-content;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.text-rotate-highlight {
+  justify-content: center;
+  overflow: hidden;
+  padding: 0.1em 0.28em;
+  border-radius: 0.16em;
+  white-space: nowrap;
+}
+
+.text-rotate-highlight-content {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  perspective: 480px;
+  white-space: pre;
+}
+
+.text-rotate-word {
+  display: inline-flex;
+  overflow: hidden;
+}
+
+.text-rotate-space {
+  white-space: pre;
+}

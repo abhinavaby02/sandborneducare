@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'DM Sans', 'Noto Sans Malayalam', sans-serif;
+  color: #182643;
+  background: #f8f6f1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  scroll-behavior: smooth;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { color: #0f2557; background: #f4d899; }
+
+html[lang='ml'], html[lang='ml'] body {
+  font-family: 'Noto Sans Malayalam', sans-serif;
+}
+
+.ml-copy {
+  line-height: 1.95;
+  letter-spacing: 0;
+  overflow: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+@supports (padding: env(safe-area-inset-bottom)) {
+  .floating-contact-bar { padding-bottom: env(safe-area-inset-bottom); }
+}
