@@ -4,9 +4,8 @@ import SectionHeading from './SectionHeading';
 
 export default function BranchesAndFootprint() {
   const { t } = useLanguage();
-  const mapQuery = 'EDATHIL Building, 1st Floor, Kanakkari Jn., Kottayam 686632, Kerala';
-  const mapLink = `https://maps.google.com/?q=${encodeURIComponent(mapQuery)}`;
-  const mapEmbed = 'https://maps.google.com/maps?ll=9.705879%2C76.547045&z=14&output=embed';
+  const mapLink = 'https://maps.app.goo.gl/8QboqpNTRg1oofqU8';
+  const mapEmbed = 'https://maps.google.com/maps?q=9.7025029%2C76.5475919&z=17&output=embed';
 
   return (
     <section id="regions" className="bg-white py-12 sm:py-20 md:py-28">
