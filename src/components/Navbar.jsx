@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-import brandLogo from '../sandborn-logo.svg';
+import brandLogo from '../sandborn-logo.png';
 
 export default function Navbar() {
   const { language, setLanguage, t } = useLanguage();
@@ -22,7 +22,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-navy/10 bg-paper">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:h-[76px] sm:px-5 lg:px-8">
         <a href="#home" className="flex min-w-0 items-center" aria-label="Sandborn Educare home">
-          <img src={brandLogo} alt="Sandborn Educare" className="h-9 w-auto sm:h-12" />
+          <img src={brandLogo} alt="Sandborn Educare" className="h-14 w-auto sm:h-16" />
         </a>
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Main navigation">
           {links.map(([href, label]) => <a key={href} href={href} className="text-sm font-medium text-slate-600 transition-colors hover:text-navy">{label}</a>)}

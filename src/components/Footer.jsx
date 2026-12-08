@@ -1,6 +1,6 @@
 import { Instagram } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-import brandLogo from '../sandborn-logo.svg';
+import brandLogo from '../sandborn-logo.png';
 
 export default function Footer() {
   const { t } = useLanguage();
@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="mx-auto grid max-w-7xl gap-x-8 gap-y-7 px-4 py-9 sm:px-5 sm:py-12 md:grid-cols-4 lg:px-8">
         <div>
           <a href="#home" className="inline-flex items-center" aria-label="Sandborn Educare home">
-            <img src={brandLogo} alt="Sandborn Educare" className="h-12 w-auto" />
+            <img src={brandLogo} alt="Sandborn Educare" className="h-16 w-auto" />
           </a>
           <p className="mt-3 max-w-xs text-sm leading-6 text-slate-600">{t.footer.tagline}</p>
           <p className="mt-3 text-sm text-slate-600">{t.footer.contactPerson}</p>
