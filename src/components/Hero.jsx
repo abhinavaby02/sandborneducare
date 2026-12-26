@@ -1,16 +1,11 @@
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { useMemo, useState } from 'react';
+import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowDownRight, ArrowUpRight, Phone } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-import RotatingText from './RotatingText';
+import CourseShowcase from './CourseShowcase';
 
 export default function Hero() {
   const { t, language } = useLanguage();
   const reduceMotion = useReducedMotion();
-  const [courseIndex, setCourseIndex] = useState(0);
-  const courses = t.courses.items;
-  const courseTitles = useMemo(() => courses.map(([name]) => name), [courses]);
-  const [, courseDescription, courseGuidance] = courses[courseIndex];
   const enter = (delay = 0) => ({
     initial: reduceMotion ? false : { opacity: 0, y: 16 },
     animate: { opacity: 1, y: 0 },
@@ -59,48 +54,7 @@ export default function Hero() {
         </div>
 
         <motion.aside {...enter(0.28)} className="border-t border-white/20 pt-5 sm:pt-7 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
-          <div role="region" aria-roledescription="carousel" aria-label={t.hero.courseCarousel} className="min-w-0">
-            <div className="flex items-center justify-between">
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#F0D8A7]">{t.hero.courseCarousel}</p>
-              <span className="text-sm tabular-nums text-white/65">
-                {String(courseIndex + 1).padStart(2, '0')} / {String(courses.length).padStart(2, '0')}
-              </span>
-            </div>
-            <div className="mt-7 min-h-[235px] sm:mt-9 sm:min-h-[250px]">
-              <span className="text-3xl font-light leading-none tabular-nums text-[#F0D8A7] sm:text-4xl">
-                {String(courseIndex + 1).padStart(2, '0')}
-              </span>
-              <h2 aria-label={courseTitles[courseIndex]} className="mt-4 font-semibold leading-tight">
-                <RotatingText
-                  aria-hidden="true"
-                  texts={courseTitles}
-                  effect="slide"
-                  direction="up"
-                  highlight
-                  highlightColor="#F4B41A"
-                  rotationInterval={4500}
-                  staggerDuration={0.02}
-                  staggerFrom="last"
-                  splitBy="words"
-                  auto={!reduceMotion}
-                  onNext={setCourseIndex}
-                  mainClassName={`text-2xl font-semibold leading-tight sm:text-3xl ${language === 'ml' ? 'leading-[1.6]' : ''}`}
-                />
-              </h2>
-              <AnimatePresence mode="wait" initial={false}>
-                <motion.div
-                  key={courseIndex}
-                  initial={reduceMotion ? false : { opacity: 0, y: 14 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={reduceMotion ? undefined : { opacity: 0, y: -10 }}
-                  transition={{ duration: reduceMotion ? 0 : 0.3, ease: 'easeOut' }}
-                >
-                  <p className="mt-3 text-sm leading-6 text-white/75">{courseDescription}</p>
-                  <p className="mt-2 text-xs leading-5 text-white/55">{courseGuidance}</p>
-                </motion.div>
-              </AnimatePresence>
-            </div>
-          </div>
+          <CourseShowcase />
         </motion.aside>
       </div>
     </section>
